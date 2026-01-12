@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="11">
+      <module name="KTMusicPlayer.app" target="21" />
+      <module name="KTMusicPlayer.bass" target="21" />
+      <module name="KTMusicPlayer.core" target="21" />
+      <module name="KTMusicPlayer.data" target="21" />
+      <module name="KTMusicPlayer.di" target="21" />
+      <module name="KTMusicPlayer.features" target="21" />
+      <module name="KTMusicPlayer.features.audioeffects" target="21" />
+      <module name="KTMusicPlayer.features.mfilepicker" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
